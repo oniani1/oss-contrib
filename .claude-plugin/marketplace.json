@@ -1,0 +1,24 @@
+{
+  "name": "oss-contrib-dev",
+  "metadata": {
+    "description": "Local development marketplace for the oss-contrib plugin"
+  },
+  "owner": {
+    "name": "oniani1",
+    "url": "https://github.com/oniani1"
+  },
+  "plugins": [
+    {
+      "name": "oss-contrib",
+      "description": "Multi-round OSS contribution pipeline. Repo-agnostic audit with parallel agents, live verification, and honest reporting.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "oniani1",
+        "url": "https://github.com/oniani1"
+      },
+      "category": "development",
+      "strict": false
+    }
+  ]
+}

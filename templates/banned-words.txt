@@ -1,0 +1,82 @@
+# Banned words and phrases for prose output
+# Used by scripts/style-check.sh (v0.3 enforcement hook) and by skills that draft text.
+# Match is case-insensitive, whole-word where applicable.
+# Lines starting with # are comments.
+
+# AI vocabulary
+delve
+delves
+delving
+tapestry
+testament
+pivotal
+crucial
+intricate
+intricacies
+meticulous
+meticulously
+vibrant
+bolstered
+underscore
+underscores
+interplay
+garner
+garners
+enduring
+fostering
+showcasing
+highlighting
+emphasizing
+enhance
+enhances
+enhanced
+
+# Promotional fluff
+boasts
+groundbreaking
+renowned
+nestled
+profound
+exemplifies
+exemplify
+
+# Fake-depth
+cultivating
+encompassing
+resonate
+resonates
+resonating
+symbolizing
+
+# Significance inflation
+is a testament
+serves as
+stands as
+vital role
+significant role
+pivotal role
+key turning point
+evolving landscape
+indelible mark
+deeply rooted
+represents a shift
+setting the stage
+
+# Didactic
+it is important to note
+it should be emphasized
+it is worth noting
+let's explore
+let's dive into
+let's take a look
+
+# Vague attributions (require named source)
+experts argue
+industry reports suggest
+studies show
+research indicates
+
+# Structural patterns (regex-ish; style-check.sh handles detection)
+# "not just X, but also Y"
+# "despite its [good things], [subject] faces"
+# em-dash overuse (more than 1 per paragraph)

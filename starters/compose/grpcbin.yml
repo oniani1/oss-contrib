@@ -1,0 +1,10 @@
+version: "3.8"
+
+services:
+  grpcbin:
+    image: moul/grpcbin
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    # Usage: connect via `grpcbin:9000` from other containers on the same
+    # network, or `localhost:9000` from the host.

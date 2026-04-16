@@ -1,0 +1,16 @@
+[package]
+name    = "repro"
+version = "0.0.1"
+edition = "2021"
+# rust-version = "1.82"
+
+# Add the target repo's dependencies here, pinned to the versions in
+# the target's Cargo.toml.
+[dependencies]
+
+[[bin]]
+name = "repro"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3

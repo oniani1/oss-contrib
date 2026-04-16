@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  postgres:
+    image: postgres:15-bookworm
+    environment:
+      POSTGRES_DB: repro
+      POSTGRES_USER: repro
+      POSTGRES_PASSWORD: repro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U repro"]
+      interval: 2s
+      timeout: 2s
+      retries: 20
+    ports:
+      - "5432:5432"

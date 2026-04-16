@@ -1,0 +1,11 @@
+{
+  "name": "oss-contrib",
+  "version": "0.1.0",
+  "description": "Multi-round OSS contribution pipeline. Scan, verify, reproduce, live-test, fix-verify, report, across any ecosystem.",
+  "author": {
+    "name": "oniani1",
+    "url": "https://github.com/oniani1"
+  },
+  "homepage": "https://github.com/oniani1/oss-contrib",
+  "license": "MIT"
+}

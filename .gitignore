@@ -1,0 +1,39 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local dev
+.env
+.env.local
+*.log
+
+# Rust (in case someone cargo-builds a starter)
+target/
+Cargo.lock.local
+
+# Node (same reason)
+node_modules/
+dist/
+.npm/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Audit output — anyone running the plugin generates these in their cwd
+# Shouldn't land in this repo even if someone accidentally runs it here
+/20*-*-*-*/
+/repro-F*/
+
+# Claude-side cache
+.claude/cache/
